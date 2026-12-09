@@ -1,0 +1,6 @@
+{
+  "name": "SkyPulse",
+  "description": "Clean Material You weather forecasting app with hourly and 10-day outlooks, air quality, and real-time interactive precipitation radar maps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

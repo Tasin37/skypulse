@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">SkyPulse</string>
+    <string name="nav_forecast">Forecast</string>
+    <string name="nav_radar">Radar</string>
+    <string name="nav_locations">Cities</string>
+    <string name="cd_search_city">Search city</string>
+    <string name="cd_use_current_location">Use current location</string>
+    <string name="cd_settings">Weather units and settings</string>
+    <string name="cd_refresh_weather">Refresh weather</string>
+    <string name="cd_radar_play_pause">Play or pause radar timeline</string>
+    <string name="cd_radar_zoom_in">Zoom in radar map</string>
+    <string name="cd_radar_zoom_out">Zoom out radar map</string>
+    <string name="cd_radar_recenter">Recenter radar on selected city</string>
+    <string name="cd_delete_location">Remove saved city</string>
+    <string name="cd_back">Navigate back</string>
+</resources>
